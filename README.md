@@ -17,4 +17,4 @@ Just open `index.html` in a browser.
 (For the IP fetch to work, you may need to serve it over HTTP instead of opening the file directly.)
 
 ---
-Made with curiosity and a bit of boredom by Ardiansyah Maulana. 🌙
+Made with curiosity and a bit of boredom by Ardi Maul. 🌙
